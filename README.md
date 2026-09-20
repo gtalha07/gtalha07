@@ -9,7 +9,7 @@
 <h2 align="center">🏆 Certifications</h2>
 
 <p align="center">
-<a href="https://www.credly.com/badges/de38c2f8-7840-4860-acc0-16df0f8ccad6/public_url"><img src="https://images.credly.com/size/500x500/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" width="160"></a><a href="https://www.credly.com/badges/b4e987bc-253f-414b-a849-48f0425a83e0/public_url"><img src="https://images.credly.com/size/500x500/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="160"></a>
+<a href="https://www.credly.com/badges/de38c2f8-7840-4860-acc0-16df0f8ccad6/public_url"><img src="https://images.credly.com/size/500x500/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" width="180"></a><a href="https://www.credly.com/badges/b4e987bc-253f-414b-a849-48f0425a83e0/public_url"><img src="https://images.credly.com/size/500x500/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Certified Cloud Practitioner" width="180"></a>
 </p>
 <br>
 <h2 align="center">🌐 Open Source</h2>
