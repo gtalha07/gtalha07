@@ -17,6 +17,15 @@
 />
   </a>
 </p>
+<p align="center">
+  <a href="https://www.credly.com/badges/b4e987bc-253f-414b-a849-48f0425a83e0/public_url">
+   <img
+  src="https://images.credly.com/size/500x500/images/b4e987bc-253f-414b-a849-48f0425a83e0/image.png"
+  alt="AWS Certified Cloud Practitioner"
+  width="180"
+/>
+  </a>
+</p>
 <br>
 <h2 align="center">🌐 Open Source</h2>
 
