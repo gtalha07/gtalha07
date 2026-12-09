@@ -81,10 +81,6 @@
 
 <h2 align="center"> 🔗 Links </h2>
 <p align="center">
-  <a href="https://gtalha.dev">
-    <img src="https://img.shields.io/badge/Portfolio-gtalha.dev-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-<p align="center">
   <a href="https://www.upwork.com/freelancers/~01e642f5803dd1a29c">
     <img src="https://img.shields.io/badge/Upwork-Profile-14A800?style=for-the-badge&logo=upwork&logoColor=white" />
   </a>
